@@ -1,0 +1,11 @@
+# Gradle Build & Cache
+.gradle/
+build/
+
+# MCreator Local Environment & Test Client
+.mcreator/
+run/
+
+# OS Junk
+.DS_Store
+Thumbs.db

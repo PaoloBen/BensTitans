@@ -1,0 +1,434 @@
+{
+  "titan_idle": {
+    "sounds": [
+      {
+        "name": "benstitans:titan01_idle_0",
+        "stream": false
+      },
+      {
+        "name": "benstitans:titan01_idle_1",
+        "stream": false
+      },
+      {
+        "name": "benstitans:titan01_idle_2",
+        "stream": false
+      },
+      {
+        "name": "benstitans:titan01_idle_3",
+        "stream": false
+      }
+    ]
+  },
+  "titan_death": {
+    "sounds": [
+      {
+        "name": "benstitans:titan01_death",
+        "stream": false
+      }
+    ]
+  },
+  "titan_stomp": {
+    "sounds": [
+      {
+        "name": "benstitans:titan01_stomp_0",
+        "stream": false
+      },
+      {
+        "name": "benstitans:titan01_stomp_1",
+        "stream": false
+      },
+      {
+        "name": "benstitans:titan01_stomp_2",
+        "stream": false
+      },
+      {
+        "name": "benstitans:titan01_stomp_3",
+        "stream": false
+      }
+    ]
+  },
+  "titan_roar": {
+    "sounds": [
+      {
+        "name": "benstitans:titan01_roar",
+        "stream": false
+      }
+    ]
+  },
+  "titan_eat": {
+    "sounds": [
+      {
+        "name": "benstitans:titan01_eat_0",
+        "stream": false
+      },
+      {
+        "name": "benstitans:titan01_eat_1",
+        "stream": false
+      },
+      {
+        "name": "benstitans:titan01_eat_2",
+        "stream": false
+      }
+    ]
+  },
+  "titan_hurt": {
+    "sounds": [
+      {
+        "name": "benstitans:titan01_hurt_0",
+        "stream": false
+      },
+      {
+        "name": "benstitans:titan01_hurt_1",
+        "stream": false
+      },
+      {
+        "name": "benstitans:titan01_hurt_2",
+        "stream": false
+      }
+    ]
+  },
+  "titan_bite": {
+    "sounds": [
+      {
+        "name": "benstitans:titan01_bite",
+        "stream": false
+      }
+    ]
+  },
+  "titan_scratch": {
+    "sounds": [
+      {
+        "name": "benstitans:titan01_scratch_attack",
+        "stream": false
+      }
+    ]
+  },
+  "titan_stomp_attack": {
+    "sounds": [
+      {
+        "name": "benstitans:titan01_stomp_attack",
+        "stream": false
+      }
+    ]
+  },
+  "titan_tail": {
+    "sounds": [
+      {
+        "name": "benstitans:titan01_tail_attack",
+        "stream": false
+      }
+    ]
+  },
+  "titan_beam_loop": {
+    "sounds": [
+      {
+        "name": "benstitans:titan_beam_loop",
+        "stream": false
+      }
+    ]
+  },
+  "titan_beam_end": {
+    "sounds": [
+      {
+        "name": "benstitans:titan_beam_end",
+        "stream": false
+      }
+    ]
+  },
+  "titan_charge_almost_complete": {
+    "sounds": [
+      {
+        "name": "benstitans:titan_charge_almost_complete",
+        "stream": false
+      }
+    ]
+  },
+  "titan_charge_normal": {
+    "sounds": [
+      {
+        "name": "benstitans:titan_charge_normal",
+        "stream": false
+      }
+    ]
+  },
+  "titan_beam_fire": {
+    "sounds": [
+      {
+        "name": "benstitans:titan_beam_fire",
+        "stream": false
+      }
+    ]
+  },
+  "titan_charge_complete": {
+    "sounds": [
+      {
+        "name": "benstitans:titan_charge_complete",
+        "stream": false
+      }
+    ]
+  },
+  "titan_beam_start": {
+    "sounds": [
+      {
+        "name": "benstitans:titan_beam_start",
+        "stream": false
+      }
+    ]
+  },
+  "evolved_beam_fire": {
+    "sounds": [
+      {
+        "name": "benstitans:evolved_beam_fire",
+        "stream": false
+      }
+    ]
+  },
+  "evolved_charge_normal": {
+    "sounds": [
+      {
+        "name": "benstitans:evolved_charge_normal",
+        "stream": false
+      }
+    ]
+  },
+  "evolved_charge_almost_complete": {
+    "sounds": [
+      {
+        "name": "benstitans:evolved_charge_almost_complete",
+        "stream": false
+      }
+    ]
+  },
+  "evolved_roar": {
+    "sounds": [
+      {
+        "name": "benstitans:evolved_roar",
+        "stream": false
+      }
+    ]
+  },
+  "titan_call": {
+    "sounds": [
+      {
+        "name": "benstitans:titan_call",
+        "stream": true
+      }
+    ]
+  },
+  "evolved_death": {
+    "sounds": [
+      {
+        "name": "benstitans:evolved_death",
+        "stream": false
+      }
+    ]
+  },
+  "nuclear_pulse_charge1": {
+    "sounds": [
+      {
+        "name": "benstitans:nuclear_pulse_charge1",
+        "stream": false
+      }
+    ]
+  },
+  "nuclear_pulse_charge2": {
+    "sounds": [
+      {
+        "name": "benstitans:nuclear_pulse_charge2",
+        "stream": false
+      }
+    ]
+  },
+  "nuclear_pulse_charge3": {
+    "sounds": [
+      {
+        "name": "benstitans:nuclear_pulse_charge3",
+        "stream": false
+      }
+    ]
+  },
+  "nuclear_pulse_fire": {
+    "sounds": [
+      {
+        "name": "benstitans:nuclear_pulse_fire",
+        "stream": false
+      }
+    ]
+  },
+  "x_scratch": {
+    "sounds": [
+      {
+        "name": "benstitans:x_scratch_attack",
+        "stream": false
+      }
+    ]
+  },
+  "tackle_wound_up": {
+    "sounds": [
+      {
+        "name": "benstitans:tackle_wound_up",
+        "stream": false
+      }
+    ]
+  },
+  "clash_detonation": {
+    "sounds": [
+      {
+        "name": "benstitans:clash_detonation",
+        "stream": false
+      }
+    ]
+  },
+  "dagonzilla_idle": {
+    "sounds": [
+      {
+        "name": "benstitans:dagonzilla_idle_0",
+        "stream": false
+      },
+      {
+        "name": "benstitans:dagonzilla_idle_1",
+        "stream": false
+      },
+      {
+        "name": "benstitans:dagonzilla_idle_2",
+        "stream": false
+      },
+      {
+        "name": "benstitans:dagonzilla_idle_3",
+        "stream": false
+      }
+    ]
+  },
+  "dagonzilla_stomp": {
+    "sounds": [
+      {
+        "name": "benstitans:dagonzilla_stomp_0",
+        "stream": false
+      },
+      {
+        "name": "benstitans:dagonzilla_stomp_1",
+        "stream": false
+      },
+      {
+        "name": "benstitans:dagonzilla_stomp_2",
+        "stream": false
+      },
+      {
+        "name": "benstitans:dagonzilla_stomp_3",
+        "stream": false
+      }
+    ]
+  },
+  "evolved_charge_complete": {
+    "sounds": [
+      {
+        "name": "benstitans:evolved_charge_complete",
+        "stream": false
+      }
+    ]
+  },
+  "evolved_beam_start": {
+    "sounds": [
+      {
+        "name": "benstitans:evolved_beam_start",
+        "stream": false
+      }
+    ]
+  },
+  "dagonzilla_roar": {
+    "sounds": [
+      {
+        "name": "benstitans:dagonzilla_roar",
+        "stream": false
+      }
+    ]
+  },
+  "dagonzilla_charge_normal": {
+    "sounds": [
+      {
+        "name": "benstitans:dagonzilla_charge_normal",
+        "stream": false
+      }
+    ]
+  },
+  "dagonzilla_charge_complete": {
+    "sounds": [
+      {
+        "name": "benstitans:dagonzilla_charge_complete",
+        "stream": false
+      }
+    ]
+  },
+  "dagonzilla_charge_almost_complete": {
+    "sounds": [
+      {
+        "name": "benstitans:dagonzilla_charge_almost_complete",
+        "stream": false
+      }
+    ]
+  },
+  "dagonzilla_beam_start": {
+    "sounds": [
+      {
+        "name": "benstitans:dagonzilla_beam_start",
+        "stream": false
+      }
+    ]
+  },
+  "dagonzilla_beam_loop": {
+    "sounds": [
+      {
+        "name": "benstitans:dagonzilla_beam_loop",
+        "stream": false
+      }
+    ]
+  },
+  "dagonzilla_beam_fire": {
+    "sounds": [
+      {
+        "name": "benstitans:dagonzilla_beam_fire",
+        "stream": false
+      }
+    ]
+  },
+  "evolved_beam_loop": {
+    "sounds": [
+      {
+        "name": "benstitans:evolved_beam_loop",
+        "stream": false
+      }
+    ]
+  },
+  "thermonuclear_pulse_charge1": {
+    "sounds": [
+      {
+        "name": "benstitans:thermonuclear_pulse_charge1",
+        "stream": false
+      }
+    ]
+  },
+  "thermonuclear_pulse_charge2": {
+    "sounds": [
+      {
+        "name": "benstitans:thermonuclear_pulse_charge2",
+        "stream": false
+      }
+    ]
+  },
+  "thermonuclear_pulse_charge3": {
+    "sounds": [
+      {
+        "name": "benstitans:thermonuclear_pulse_charge3",
+        "stream": false
+      }
+    ]
+  },
+  "thermonuclear_pulse_fire": {
+    "sounds": [
+      {
+        "name": "benstitans:thermonuclear_pulse_fire",
+        "stream": false
+      }
+    ]
+  }
+}

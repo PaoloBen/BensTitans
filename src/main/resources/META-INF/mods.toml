@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GNU General Public License version 3 (GPLv3)"
+
+[[mods]]
+modId="benstitans"
+version="1.0.0"
+displayName="Ben's Titans"
+displayURL="https://mcreator.net"
+credits="Created using mod maker MCreator - https://mcreator.net/about"
+authors="benndevs"
+description="A test mod I made to clone Tremozilla from Alex's Caves"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[dependencies.benstitans]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

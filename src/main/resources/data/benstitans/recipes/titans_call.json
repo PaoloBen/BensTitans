@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "benstitans:disc_fragment_orca"
+    }
+  },
+  "result": {
+    "item": "benstitans:titans_call",
+    "count": 1
+  }
+}
