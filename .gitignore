@@ -9,3 +9,6 @@ run/
 # OS Junk
 .DS_Store
 Thumbs.db
+
+# MCreator Workspace File
+benstitans.mcreator
